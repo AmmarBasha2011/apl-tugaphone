@@ -2,7 +2,7 @@
   "name": "tugaphone",
   "package": "tugaphone",
   "version": "1.0.0",
-  "title": "مكتبة tugaphone — مكتبة tugaphone للغة APL للغة APL",
+  "title": "مكتبة tugaphone للغة APL",
   "description": "مكتبة tugaphone للغة APL. كلمات عربية للغة APL تلف حزمة tugaphone.",
   "entry": "tugaphone_funcs.py",
   "license": "PSF-2.0",
